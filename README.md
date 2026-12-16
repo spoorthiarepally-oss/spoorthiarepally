@@ -8,6 +8,8 @@
 
 🎯 Aiming to solve real-world problems
 
+💡 Passionate about technology and coding
+
 </div>---
 
 🛠️ Tech Stack
@@ -38,7 +40,11 @@ Project| About
 
 🤝 Connect With Me
 
-<div align="center"><a href="https://github.com/spoorthiarepally-oss">
+<div align="center"><a href="https://www.linkedin.com/in/spoorthi-arepally-8b8a35434">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a><a href="mailto:spoorthiarepally@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" />
+</a><a href="https://github.com/spoorthiarepally-oss">
 <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
 </a></div>---
 
